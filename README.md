@@ -1,0 +1,1 @@
+General learning about the Google AgentDevKit and implementation purpose is to gain knowlege how to build agenttoagent or a workflow by which using any orchestraion i can learn to make this usage in real world problem solving
